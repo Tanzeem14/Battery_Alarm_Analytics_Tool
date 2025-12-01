@@ -69,7 +69,7 @@ pip install -r requirements.txt
 
 ### 3️⃣ Run the Application
 ```bash
-python -m core.main
+python -m core.main2
 ```
 
 ## 🚀 Usage
@@ -101,3 +101,4 @@ Battery-Analytics/
 │── requirements.txt
 │── README.md
 ```
+
