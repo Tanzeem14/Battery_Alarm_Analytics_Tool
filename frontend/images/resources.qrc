@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/images">
+    <file>background.jpg</file>
+    <file>gradient-painted-texture-illustration.jpg</file>
+  </qresource>
+</RCC>
